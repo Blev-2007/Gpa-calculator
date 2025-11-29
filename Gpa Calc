@@ -1,0 +1,12 @@
+classes = int(input("How many classes? "))
+total_points = 0
+total_hours = 0
+
+for i in range(classes):
+    grade = float(input("Enter grade points for class (A=4, B=3, etc.): "))
+    hours = float(input("Enter credit hours: "))
+    total_points += grade * hours
+    total_hours += hours
+
+gpa = total_points / total_hours
+print("Your GPA is:", gpa)
